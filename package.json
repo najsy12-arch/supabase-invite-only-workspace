@@ -1,0 +1,1 @@
+{"name":"supabase-invite-only-workspace","private":true,"type":"module","scripts":{"test":"node --test"},"devDependencies":{"@electric-sql/pglite":"0.3.14"},"engines":{"node":">=22"}}
